@@ -43,7 +43,6 @@ button { font: inherit; }
 .site-header { border-bottom: 1px solid var(--line); }
 .navigation { display: flex; align-items: center; min-height: 5rem; gap: clamp(1.3rem, 4vw, 3.7rem); }
 .brand { display: flex; }
-.brand img { object-fit: contain; image-rendering: pixelated; }
 .navigation nav { display: flex; align-self: stretch; gap: clamp(1.2rem, 3vw, 2.7rem); }
 .navigation nav a {
     display: grid;
@@ -83,17 +82,17 @@ button { font: inherit; }
 .button-link:hover, .theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
 main:focus { outline: none; }
 .page-heading {
-    padding: clamp(2.5rem, 5vw, 4.9rem) 0 clamp(1.65rem, 3vw, 2.75rem);
+    padding: clamp(2rem, 4vw, 3.92rem) 0 clamp(1.32rem, 2.4vw, 2.2rem);
     border-bottom: 1px solid var(--line);
     display: flex;
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 1.5rem;
+    gap: 1.2rem;
 }
 h1, h2, p, figure { margin: 0; }
 h1 {
-    font-size: clamp(3.4rem, 6.35vw, 6rem);
+    font-size: clamp(2.72rem, 5.08vw, 4.8rem);
     line-height: 1.04;
     font-weight: 650;
     letter-spacing: -.065em;
@@ -195,9 +194,9 @@ strong { color: var(--text); font-weight: 600; }
 }
 @media (max-width: 30rem) {
     .navigation { gap: .85rem; }
-    .brand img { width: 2.4rem; height: 1.6rem; }
+    .brand img { width: 1.875rem; height: 1.875rem; }
     .navigation nav { gap: clamp(.6rem, 2.5vw, 1rem); }
     .navigation nav a { font-size: .86rem; }
     .theme-toggle { width: 2.1rem; height: 2.1rem; }
-    h1 { font-size: clamp(2.65rem, 12vw, 3.7rem); }
+    h1 { font-size: clamp(2.12rem, 9.6vw, 2.96rem); }
 }

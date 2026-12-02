@@ -7,7 +7,7 @@
     <meta name="description" content="Abdullah Rashid’s portfolio. Computer Science at the University of Calgary, with projects in back-end development and applied machine learning.">
     <script src="{{ url_for('static', filename='theme.js') }}"></script>
     <link href="{{ url_for('static', filename='styles.css') }}" rel="stylesheet">
-    <link rel="icon" href="{{ url_for('static', filename='whale-logo.png') }}" type="image/png">
+    <link rel="icon" href="{{ url_for('static', filename='headshot-icon.png') }}" type="image/png" sizes="128x128">
     <title>{% block title %}{% endblock %} · Abdullah Rashid</title>
 </head>
 <body>
@@ -15,7 +15,7 @@
     <header class="site-header">
         <div class="container navigation">
             <a class="brand" href="{{ url_for('index') }}" aria-label="Abdullah Rashid home">
-                <img src="{{ url_for('static', filename='whale-logo.png') }}" alt="" width="60" height="40">
+                <img src="{{ url_for('static', filename='headshot-icon.png') }}" alt="" width="40" height="40">
             </a>
             <nav aria-label="Main navigation">
                 {% for endpoint, label in [('index', 'Home'), ('projects', 'Projects'), ('resume', 'Resume')] %}
