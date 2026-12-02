@@ -1,4 +1,4 @@
-from flask import Flask, render_template
+from flask import Flask, render_template, send_from_directory
 
 app = Flask(__name__, template_folder="public", static_folder="public/static")
 app.config.update(
@@ -66,3 +66,8 @@ def projects():
 @app.route("/resume")
 def resume():
     return render_template("resume.html")
+
+
+@app.route("/resume-download.pdf")
+def download_resume():
+    return send_from_directory(app.static_folder, "Abdullah_Rashid_Resume.pdf", as_attachment=True)

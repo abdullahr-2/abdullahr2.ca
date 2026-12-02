@@ -8,7 +8,7 @@ This repository contains the source code for the website, built from my own GUI 
 
 - **Home** introduces my academic background, development experience, and career interests, with links to my GitHub and LinkedIn profiles.
 - **Projects** highlights Signal, Spring Store, Vehicle Dealership, and Finding X through short descriptions, technology lists, and repository links.
-- **Resume** provides a dedicated page for my resume, with content to be added.
+- **Resume** displays my resume and offers the original PDF to open or download.
 - **Contact** offers a direct email link.
 - **Responsive design** adapts the layout for desktop and mobile screens.
 - **Light and dark themes** use a black base and blue accents, with the selected theme saved between visits.

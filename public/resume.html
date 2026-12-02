@@ -1,2 +1,15 @@
 {% extends "layout.html" %}
 {% block title %}Resume{% endblock %}
+{% block main %}
+    {% set resume_pdf = url_for('static', filename='Abdullah_Rashid_Resume.pdf') %}
+    <header class="page-heading">
+        <h1>Resume<span class="period">.</span></h1>
+        <div class="resume-actions">
+            <a class="button-link" href="{{ resume_pdf }}">Open PDF</a>
+            <a class="button-link" href="{{ url_for('download_resume') }}" download>Download PDF</a>
+        </div>
+    </header>
+    <img class="resume-preview" src="{{ url_for('static', filename='resume-preview.png') }}"
+         alt="Preview of Abdullah Rashid's resume. Select Open PDF for the document text."
+         width="2040" height="2640">
+{% endblock %}
