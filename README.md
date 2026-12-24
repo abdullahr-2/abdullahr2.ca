@@ -1,13 +1,13 @@
 ﻿# Abdullah Rashid's Portfolio
 
-My personal portfolio website, showcasing my background, software projects, and interests in back-end development and applied machine learning. I am a Computer Science student at the University of Calgary, seeking a Summer 2027 internship or co-op.
+My personal portfolio website, showcasing my background, software projects, and interests in back-end development and applied machine learning. I am a Computer Science student at the University of Calgary, seeking a co-op or internship from May 2027 onward.
 
 This repository contains the source code for the website, built from my own GUI design sketch.
 
 ## Features
 
 - **Home** introduces my academic background, development experience, and career interests, with links to my GitHub and LinkedIn profiles.
-- **Projects** highlights Signal, Spring Store, Vehicle Dealership, and Finding X through short descriptions, technology lists, and repository links.
+- **Projects** highlights WellSimple, Signal, Spring Store, Vehicle Dealership, and Finding X through short descriptions, technology lists, and repository links.
 - **Resume** displays my resume and offers the original PDF to open or download.
 - **Contact** offers a direct email link.
 - **Responsive design** adapts the layout for desktop and mobile screens.
