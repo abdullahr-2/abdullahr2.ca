@@ -9,6 +9,17 @@ app.config.update(
 
 PROJECTS = (
     {
+        "name": "WellSimple",
+        "repository": "https://github.com/abdullahr-2/wellsimple",
+        "stack": ("Python", "scikit-learn", "JavaScript", "Databricks", "Cloudflare Pages"),
+        "about": (
+            "A prototype from a team of three that uses sensor data and crew repair notes to "
+            "help decide which oil wells need attention, a finalist at the DSMLC Canary x "
+            "Chirality 2026 Datathon. I connected the hosted app to Databricks, moved fleet "
+            "scoring behind an authenticated API, and edited the demo video."
+        ),
+    },
+    {
         "name": "Signal",
         "repository": "https://github.com/alijaffary603/HTC-1",
         "stack": ("Python", "React", "TypeScript", "Gemini API", "Google Maps"),
