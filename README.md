@@ -7,7 +7,7 @@ This repository contains the source code for the website, built from my own GUI 
 ## Features
 
 - **Home** introduces my academic background, development experience, and career interests, with links to my GitHub and LinkedIn profiles.
-- **Projects** highlights WellSimple, Signal, Spring Store, Vehicle Dealership, and Finding X through short descriptions, technology lists, and repository links.
+- **Projects** highlights WellSimple, Signal, Spring Store, Vehicle Dealership, and Finding X. Clicking a project opens a pop-up with more detail.
 - **Resume** displays my resume and offers the original PDF to open or download.
 - **Contact** offers a direct email link.
 - **Responsive design** adapts the layout for desktop and mobile screens.
@@ -18,7 +18,7 @@ This repository contains the source code for the website, built from my own GUI 
 - **Python and Flask** for routing and serving pages.
 - **Jinja** for reusable templates and project cards.
 - **HTML and CSS** for page structure, styling, and responsive layouts.
-- **JavaScript** for theme switching and saving preferences.
+- **JavaScript** for project pop-ups, theme switching, and saving preferences.
 
 ## Connect
 
